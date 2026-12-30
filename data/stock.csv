@@ -1,0 +1,61 @@
+product,channel,stock_in_hand,open_orders
+Rolled Oats,Marketplace A,1606,430
+Rolled Oats,Marketplace B,429,110
+Rolled Oats,Quick Commerce A,687,160
+Rolled Oats,Quick Commerce B,105,310
+Fruit Muesli,Marketplace A,554,350
+Fruit Muesli,Marketplace B,314,100
+Fruit Muesli,Quick Commerce A,140,120
+Fruit Muesli,Quick Commerce B,170,120
+Peanut Butter,Marketplace A,2717,540
+Peanut Butter,Marketplace B,478,550
+Peanut Butter,Quick Commerce A,1119,640
+Peanut Butter,Quick Commerce B,705,200
+Green Tea,Marketplace A,1147,0
+Green Tea,Marketplace B,558,360
+Green Tea,Quick Commerce A,158,140
+Green Tea,Quick Commerce B,412,200
+Filter Coffee,Marketplace A,330,20
+Filter Coffee,Marketplace B,126,170
+Filter Coffee,Quick Commerce A,570,210
+Filter Coffee,Quick Commerce B,52,120
+Herbal Tea,Marketplace A,767,430
+Herbal Tea,Marketplace B,348,230
+Herbal Tea,Quick Commerce A,77,230
+Herbal Tea,Quick Commerce B,354,80
+Trail Mix,Marketplace A,627,90
+Trail Mix,Marketplace B,290,330
+Trail Mix,Quick Commerce A,1142,450
+Trail Mix,Quick Commerce B,351,250
+Protein Bar,Marketplace A,1917,970
+Protein Bar,Marketplace B,269,490
+Protein Bar,Quick Commerce A,250,40
+Protein Bar,Quick Commerce B,202,90
+Sesame Oil,Marketplace A,320,280
+Sesame Oil,Marketplace B,871,110
+Sesame Oil,Quick Commerce A,561,410
+Sesame Oil,Quick Commerce B,627,120
+Tomato Paste,Marketplace A,800,650
+Tomato Paste,Marketplace B,1365,250
+Tomato Paste,Quick Commerce A,1885,820
+Tomato Paste,Quick Commerce B,441,290
+Pasta,Marketplace A,832,1160
+Pasta,Marketplace B,501,540
+Pasta,Quick Commerce A,721,130
+Pasta,Quick Commerce B,527,20
+Red Lentils,Marketplace A,2084,780
+Red Lentils,Marketplace B,530,180
+Red Lentils,Quick Commerce A,373,650
+Red Lentils,Quick Commerce B,367,90
+Rock Salt,Marketplace A,1242,1110
+Rock Salt,Marketplace B,200,220
+Rock Salt,Quick Commerce A,217,700
+Rock Salt,Quick Commerce B,888,430
+Corn Flakes,Marketplace A,505,80
+Corn Flakes,Marketplace B,98,50
+Corn Flakes,Quick Commerce A,62,30
+Corn Flakes,Quick Commerce B,20,60
+Rice Crackers,Marketplace A,800,480
+Rice Crackers,Marketplace B,887,250
+Rice Crackers,Quick Commerce A,248,220
+Rice Crackers,Quick Commerce B,98,140

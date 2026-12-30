@@ -1,0 +1,661 @@
+month,product,channel,units_sold,out_of_stock_days
+2025-01-01,Rolled Oats,Marketplace A,1735,0
+2025-02-01,Rolled Oats,Marketplace A,1235,8
+2025-03-01,Rolled Oats,Marketplace A,1639,0
+2025-04-01,Rolled Oats,Marketplace A,1461,0
+2025-05-01,Rolled Oats,Marketplace A,1705,0
+2025-06-01,Rolled Oats,Marketplace A,1613,0
+2025-07-01,Rolled Oats,Marketplace A,1298,0
+2025-08-01,Rolled Oats,Marketplace A,1142,6
+2025-09-01,Rolled Oats,Marketplace A,1392,0
+2025-10-01,Rolled Oats,Marketplace A,1449,0
+2025-11-01,Rolled Oats,Marketplace A,1241,0
+2025-01-01,Rolled Oats,Marketplace B,965,0
+2025-02-01,Rolled Oats,Marketplace B,1027,0
+2025-03-01,Rolled Oats,Marketplace B,908,0
+2025-04-01,Rolled Oats,Marketplace B,958,0
+2025-05-01,Rolled Oats,Marketplace B,934,0
+2025-06-01,Rolled Oats,Marketplace B,942,0
+2025-07-01,Rolled Oats,Marketplace B,759,0
+2025-08-01,Rolled Oats,Marketplace B,877,0
+2025-09-01,Rolled Oats,Marketplace B,849,0
+2025-10-01,Rolled Oats,Marketplace B,783,0
+2025-11-01,Rolled Oats,Marketplace B,802,0
+2025-01-01,Rolled Oats,Quick Commerce A,495,14
+2025-02-01,Rolled Oats,Quick Commerce A,1142,0
+2025-03-01,Rolled Oats,Quick Commerce A,1119,0
+2025-04-01,Rolled Oats,Quick Commerce A,1102,0
+2025-05-01,Rolled Oats,Quick Commerce A,1017,0
+2025-06-01,Rolled Oats,Quick Commerce A,1043,0
+2025-07-01,Rolled Oats,Quick Commerce A,1020,0
+2025-08-01,Rolled Oats,Quick Commerce A,972,0
+2025-09-01,Rolled Oats,Quick Commerce A,1133,0
+2025-10-01,Rolled Oats,Quick Commerce A,1149,0
+2025-11-01,Rolled Oats,Quick Commerce A,1028,0
+2025-01-01,Rolled Oats,Quick Commerce B,755,0
+2025-02-01,Rolled Oats,Quick Commerce B,691,0
+2025-03-01,Rolled Oats,Quick Commerce B,603,0
+2025-04-01,Rolled Oats,Quick Commerce B,575,0
+2025-05-01,Rolled Oats,Quick Commerce B,647,0
+2025-06-01,Rolled Oats,Quick Commerce B,638,0
+2025-07-01,Rolled Oats,Quick Commerce B,632,0
+2025-08-01,Rolled Oats,Quick Commerce B,515,0
+2025-09-01,Rolled Oats,Quick Commerce B,551,0
+2025-10-01,Rolled Oats,Quick Commerce B,590,0
+2025-11-01,Rolled Oats,Quick Commerce B,575,0
+2025-01-01,Fruit Muesli,Marketplace A,996,0
+2025-02-01,Fruit Muesli,Marketplace A,984,0
+2025-03-01,Fruit Muesli,Marketplace A,864,0
+2025-04-01,Fruit Muesli,Marketplace A,1052,0
+2025-05-01,Fruit Muesli,Marketplace A,969,0
+2025-06-01,Fruit Muesli,Marketplace A,907,0
+2025-07-01,Fruit Muesli,Marketplace A,894,0
+2025-08-01,Fruit Muesli,Marketplace A,925,0
+2025-09-01,Fruit Muesli,Marketplace A,761,0
+2025-10-01,Fruit Muesli,Marketplace A,600,11
+2025-11-01,Fruit Muesli,Marketplace A,891,0
+2025-01-01,Fruit Muesli,Marketplace B,539,0
+2025-02-01,Fruit Muesli,Marketplace B,711,0
+2025-03-01,Fruit Muesli,Marketplace B,576,0
+2025-04-01,Fruit Muesli,Marketplace B,598,0
+2025-05-01,Fruit Muesli,Marketplace B,560,0
+2025-06-01,Fruit Muesli,Marketplace B,544,0
+2025-07-01,Fruit Muesli,Marketplace B,209,18
+2025-08-01,Fruit Muesli,Marketplace B,533,0
+2025-09-01,Fruit Muesli,Marketplace B,541,0
+2025-10-01,Fruit Muesli,Marketplace B,527,0
+2025-11-01,Fruit Muesli,Marketplace B,474,0
+2025-01-01,Fruit Muesli,Quick Commerce A,690,0
+2025-02-01,Fruit Muesli,Quick Commerce A,712,0
+2025-03-01,Fruit Muesli,Quick Commerce A,788,0
+2025-04-01,Fruit Muesli,Quick Commerce A,695,0
+2025-05-01,Fruit Muesli,Quick Commerce A,651,0
+2025-06-01,Fruit Muesli,Quick Commerce A,637,0
+2025-07-01,Fruit Muesli,Quick Commerce A,701,0
+2025-08-01,Fruit Muesli,Quick Commerce A,315,17
+2025-09-01,Fruit Muesli,Quick Commerce A,666,0
+2025-10-01,Fruit Muesli,Quick Commerce A,665,0
+2025-11-01,Fruit Muesli,Quick Commerce A,574,0
+2025-01-01,Fruit Muesli,Quick Commerce B,372,0
+2025-02-01,Fruit Muesli,Quick Commerce B,375,0
+2025-03-01,Fruit Muesli,Quick Commerce B,215,14
+2025-04-01,Fruit Muesli,Quick Commerce B,382,0
+2025-05-01,Fruit Muesli,Quick Commerce B,351,0
+2025-06-01,Fruit Muesli,Quick Commerce B,352,0
+2025-07-01,Fruit Muesli,Quick Commerce B,408,0
+2025-08-01,Fruit Muesli,Quick Commerce B,332,0
+2025-09-01,Fruit Muesli,Quick Commerce B,377,0
+2025-10-01,Fruit Muesli,Quick Commerce B,242,9
+2025-11-01,Fruit Muesli,Quick Commerce B,400,0
+2025-01-01,Peanut Butter,Marketplace A,1555,0
+2025-02-01,Peanut Butter,Marketplace A,1078,8
+2025-03-01,Peanut Butter,Marketplace A,1899,0
+2025-04-01,Peanut Butter,Marketplace A,1745,0
+2025-05-01,Peanut Butter,Marketplace A,1663,0
+2025-06-01,Peanut Butter,Marketplace A,2153,0
+2025-07-01,Peanut Butter,Marketplace A,2111,0
+2025-08-01,Peanut Butter,Marketplace A,2231,0
+2025-09-01,Peanut Butter,Marketplace A,2015,0
+2025-10-01,Peanut Butter,Marketplace A,2223,0
+2025-11-01,Peanut Butter,Marketplace A,2542,0
+2025-01-01,Peanut Butter,Marketplace B,990,0
+2025-02-01,Peanut Butter,Marketplace B,454,16
+2025-03-01,Peanut Butter,Marketplace B,1134,0
+2025-04-01,Peanut Butter,Marketplace B,1061,0
+2025-05-01,Peanut Butter,Marketplace B,949,0
+2025-06-01,Peanut Butter,Marketplace B,1162,0
+2025-07-01,Peanut Butter,Marketplace B,1239,0
+2025-08-01,Peanut Butter,Marketplace B,1286,0
+2025-09-01,Peanut Butter,Marketplace B,1385,0
+2025-10-01,Peanut Butter,Marketplace B,1367,0
+2025-11-01,Peanut Butter,Marketplace B,1363,0
+2025-01-01,Peanut Butter,Quick Commerce A,970,0
+2025-02-01,Peanut Butter,Quick Commerce A,1241,0
+2025-03-01,Peanut Butter,Quick Commerce A,1270,0
+2025-04-01,Peanut Butter,Quick Commerce A,1138,0
+2025-05-01,Peanut Butter,Quick Commerce A,1278,0
+2025-06-01,Peanut Butter,Quick Commerce A,1044,0
+2025-07-01,Peanut Butter,Quick Commerce A,1483,0
+2025-08-01,Peanut Butter,Quick Commerce A,1584,0
+2025-09-01,Peanut Butter,Quick Commerce A,1542,0
+2025-10-01,Peanut Butter,Quick Commerce A,1754,0
+2025-11-01,Peanut Butter,Quick Commerce A,1741,0
+2025-01-01,Peanut Butter,Quick Commerce B,664,0
+2025-02-01,Peanut Butter,Quick Commerce B,354,14
+2025-03-01,Peanut Butter,Quick Commerce B,734,0
+2025-04-01,Peanut Butter,Quick Commerce B,743,0
+2025-05-01,Peanut Butter,Quick Commerce B,589,8
+2025-06-01,Peanut Butter,Quick Commerce B,781,0
+2025-07-01,Peanut Butter,Quick Commerce B,755,0
+2025-08-01,Peanut Butter,Quick Commerce B,880,0
+2025-09-01,Peanut Butter,Quick Commerce B,810,0
+2025-10-01,Peanut Butter,Quick Commerce B,875,0
+2025-11-01,Peanut Butter,Quick Commerce B,875,0
+2025-01-01,Green Tea,Marketplace A,1430,0
+2025-02-01,Green Tea,Marketplace A,1298,0
+2025-03-01,Green Tea,Marketplace A,1273,0
+2025-04-01,Green Tea,Marketplace A,849,11
+2025-05-01,Green Tea,Marketplace A,1189,0
+2025-06-01,Green Tea,Marketplace A,1148,0
+2025-07-01,Green Tea,Marketplace A,1150,0
+2025-08-01,Green Tea,Marketplace A,1137,6
+2025-09-01,Green Tea,Marketplace A,1360,0
+2025-10-01,Green Tea,Marketplace A,1108,0
+2025-11-01,Green Tea,Marketplace A,1204,0
+2025-01-01,Green Tea,Marketplace B,853,0
+2025-02-01,Green Tea,Marketplace B,601,0
+2025-03-01,Green Tea,Marketplace B,733,0
+2025-04-01,Green Tea,Marketplace B,787,0
+2025-05-01,Green Tea,Marketplace B,824,0
+2025-06-01,Green Tea,Marketplace B,735,0
+2025-07-01,Green Tea,Marketplace B,661,0
+2025-08-01,Green Tea,Marketplace B,622,6
+2025-09-01,Green Tea,Marketplace B,703,0
+2025-10-01,Green Tea,Marketplace B,768,0
+2025-11-01,Green Tea,Marketplace B,614,0
+2025-01-01,Green Tea,Quick Commerce A,802,0
+2025-02-01,Green Tea,Quick Commerce A,451,14
+2025-03-01,Green Tea,Quick Commerce A,905,0
+2025-04-01,Green Tea,Quick Commerce A,896,0
+2025-05-01,Green Tea,Quick Commerce A,940,0
+2025-06-01,Green Tea,Quick Commerce A,923,0
+2025-07-01,Green Tea,Quick Commerce A,863,0
+2025-08-01,Green Tea,Quick Commerce A,807,0
+2025-09-01,Green Tea,Quick Commerce A,822,0
+2025-10-01,Green Tea,Quick Commerce A,840,0
+2025-11-01,Green Tea,Quick Commerce A,804,0
+2025-01-01,Green Tea,Quick Commerce B,544,0
+2025-02-01,Green Tea,Quick Commerce B,489,0
+2025-03-01,Green Tea,Quick Commerce B,448,0
+2025-04-01,Green Tea,Quick Commerce B,545,0
+2025-05-01,Green Tea,Quick Commerce B,471,0
+2025-06-01,Green Tea,Quick Commerce B,386,0
+2025-07-01,Green Tea,Quick Commerce B,466,0
+2025-08-01,Green Tea,Quick Commerce B,512,0
+2025-09-01,Green Tea,Quick Commerce B,514,0
+2025-10-01,Green Tea,Quick Commerce B,477,0
+2025-11-01,Green Tea,Quick Commerce B,459,0
+2025-01-01,Filter Coffee,Marketplace A,437,0
+2025-02-01,Filter Coffee,Marketplace A,472,0
+2025-03-01,Filter Coffee,Marketplace A,400,7
+2025-04-01,Filter Coffee,Marketplace A,520,0
+2025-05-01,Filter Coffee,Marketplace A,429,6
+2025-06-01,Filter Coffee,Marketplace A,520,0
+2025-07-01,Filter Coffee,Marketplace A,547,0
+2025-08-01,Filter Coffee,Marketplace A,559,0
+2025-09-01,Filter Coffee,Marketplace A,641,0
+2025-10-01,Filter Coffee,Marketplace A,484,8
+2025-11-01,Filter Coffee,Marketplace A,468,0
+2025-01-01,Filter Coffee,Marketplace B,310,0
+2025-02-01,Filter Coffee,Marketplace B,338,0
+2025-03-01,Filter Coffee,Marketplace B,299,0
+2025-04-01,Filter Coffee,Marketplace B,356,0
+2025-05-01,Filter Coffee,Marketplace B,349,0
+2025-06-01,Filter Coffee,Marketplace B,375,0
+2025-07-01,Filter Coffee,Marketplace B,293,0
+2025-08-01,Filter Coffee,Marketplace B,403,0
+2025-09-01,Filter Coffee,Marketplace B,343,0
+2025-10-01,Filter Coffee,Marketplace B,351,0
+2025-11-01,Filter Coffee,Marketplace B,354,0
+2025-01-01,Filter Coffee,Quick Commerce A,293,7
+2025-02-01,Filter Coffee,Quick Commerce A,385,0
+2025-03-01,Filter Coffee,Quick Commerce A,312,0
+2025-04-01,Filter Coffee,Quick Commerce A,355,0
+2025-05-01,Filter Coffee,Quick Commerce A,439,0
+2025-06-01,Filter Coffee,Quick Commerce A,349,0
+2025-07-01,Filter Coffee,Quick Commerce A,427,0
+2025-08-01,Filter Coffee,Quick Commerce A,474,0
+2025-09-01,Filter Coffee,Quick Commerce A,467,0
+2025-10-01,Filter Coffee,Quick Commerce A,465,0
+2025-11-01,Filter Coffee,Quick Commerce A,443,0
+2025-01-01,Filter Coffee,Quick Commerce B,192,0
+2025-02-01,Filter Coffee,Quick Commerce B,223,0
+2025-03-01,Filter Coffee,Quick Commerce B,233,0
+2025-04-01,Filter Coffee,Quick Commerce B,230,0
+2025-05-01,Filter Coffee,Quick Commerce B,225,0
+2025-06-01,Filter Coffee,Quick Commerce B,235,0
+2025-07-01,Filter Coffee,Quick Commerce B,280,0
+2025-08-01,Filter Coffee,Quick Commerce B,228,0
+2025-09-01,Filter Coffee,Quick Commerce B,272,0
+2025-10-01,Filter Coffee,Quick Commerce B,296,0
+2025-11-01,Filter Coffee,Quick Commerce B,222,0
+2025-01-01,Herbal Tea,Marketplace A,241,18
+2025-02-01,Herbal Tea,Marketplace A,593,0
+2025-03-01,Herbal Tea,Marketplace A,271,18
+2025-04-01,Herbal Tea,Marketplace A,599,0
+2025-05-01,Herbal Tea,Marketplace A,563,0
+2025-06-01,Herbal Tea,Marketplace A,598,0
+2025-07-01,Herbal Tea,Marketplace A,728,0
+2025-08-01,Herbal Tea,Marketplace A,719,0
+2025-09-01,Herbal Tea,Marketplace A,743,0
+2025-10-01,Herbal Tea,Marketplace A,719,0
+2025-11-01,Herbal Tea,Marketplace A,798,0
+2025-01-01,Herbal Tea,Marketplace B,343,0
+2025-02-01,Herbal Tea,Marketplace B,342,0
+2025-03-01,Herbal Tea,Marketplace B,325,0
+2025-04-01,Herbal Tea,Marketplace B,374,0
+2025-05-01,Herbal Tea,Marketplace B,383,0
+2025-06-01,Herbal Tea,Marketplace B,403,0
+2025-07-01,Herbal Tea,Marketplace B,408,0
+2025-08-01,Herbal Tea,Marketplace B,375,0
+2025-09-01,Herbal Tea,Marketplace B,259,11
+2025-10-01,Herbal Tea,Marketplace B,344,0
+2025-11-01,Herbal Tea,Marketplace B,431,0
+2025-01-01,Herbal Tea,Quick Commerce A,434,0
+2025-02-01,Herbal Tea,Quick Commerce A,273,8
+2025-03-01,Herbal Tea,Quick Commerce A,224,15
+2025-04-01,Herbal Tea,Quick Commerce A,405,0
+2025-05-01,Herbal Tea,Quick Commerce A,452,0
+2025-06-01,Herbal Tea,Quick Commerce A,284,14
+2025-07-01,Herbal Tea,Quick Commerce A,504,0
+2025-08-01,Herbal Tea,Quick Commerce A,449,0
+2025-09-01,Herbal Tea,Quick Commerce A,540,0
+2025-10-01,Herbal Tea,Quick Commerce A,420,0
+2025-11-01,Herbal Tea,Quick Commerce A,538,0
+2025-01-01,Herbal Tea,Quick Commerce B,212,0
+2025-02-01,Herbal Tea,Quick Commerce B,193,0
+2025-03-01,Herbal Tea,Quick Commerce B,260,0
+2025-04-01,Herbal Tea,Quick Commerce B,246,0
+2025-05-01,Herbal Tea,Quick Commerce B,245,0
+2025-06-01,Herbal Tea,Quick Commerce B,274,0
+2025-07-01,Herbal Tea,Quick Commerce B,271,0
+2025-08-01,Herbal Tea,Quick Commerce B,261,0
+2025-09-01,Herbal Tea,Quick Commerce B,260,0
+2025-10-01,Herbal Tea,Quick Commerce B,281,0
+2025-11-01,Herbal Tea,Quick Commerce B,303,0
+2025-01-01,Trail Mix,Marketplace A,1318,0
+2025-02-01,Trail Mix,Marketplace A,1372,0
+2025-03-01,Trail Mix,Marketplace A,1326,0
+2025-04-01,Trail Mix,Marketplace A,1224,0
+2025-05-01,Trail Mix,Marketplace A,1137,0
+2025-06-01,Trail Mix,Marketplace A,1259,0
+2025-07-01,Trail Mix,Marketplace A,1292,0
+2025-08-01,Trail Mix,Marketplace A,1261,0
+2025-09-01,Trail Mix,Marketplace A,1212,0
+2025-10-01,Trail Mix,Marketplace A,1150,0
+2025-11-01,Trail Mix,Marketplace A,1120,0
+2025-01-01,Trail Mix,Marketplace B,580,0
+2025-02-01,Trail Mix,Marketplace B,685,0
+2025-03-01,Trail Mix,Marketplace B,647,0
+2025-04-01,Trail Mix,Marketplace B,751,0
+2025-05-01,Trail Mix,Marketplace B,425,14
+2025-06-01,Trail Mix,Marketplace B,611,0
+2025-07-01,Trail Mix,Marketplace B,606,0
+2025-08-01,Trail Mix,Marketplace B,762,0
+2025-09-01,Trail Mix,Marketplace B,666,0
+2025-10-01,Trail Mix,Marketplace B,802,0
+2025-11-01,Trail Mix,Marketplace B,701,0
+2025-01-01,Trail Mix,Quick Commerce A,623,6
+2025-02-01,Trail Mix,Quick Commerce A,829,0
+2025-03-01,Trail Mix,Quick Commerce A,428,16
+2025-04-01,Trail Mix,Quick Commerce A,680,8
+2025-05-01,Trail Mix,Quick Commerce A,888,0
+2025-06-01,Trail Mix,Quick Commerce A,789,0
+2025-07-01,Trail Mix,Quick Commerce A,830,0
+2025-08-01,Trail Mix,Quick Commerce A,849,0
+2025-09-01,Trail Mix,Quick Commerce A,820,0
+2025-10-01,Trail Mix,Quick Commerce A,890,0
+2025-11-01,Trail Mix,Quick Commerce A,946,0
+2025-01-01,Trail Mix,Quick Commerce B,485,0
+2025-02-01,Trail Mix,Quick Commerce B,512,0
+2025-03-01,Trail Mix,Quick Commerce B,437,0
+2025-04-01,Trail Mix,Quick Commerce B,455,0
+2025-05-01,Trail Mix,Quick Commerce B,485,0
+2025-06-01,Trail Mix,Quick Commerce B,568,0
+2025-07-01,Trail Mix,Quick Commerce B,481,0
+2025-08-01,Trail Mix,Quick Commerce B,533,0
+2025-09-01,Trail Mix,Quick Commerce B,452,0
+2025-10-01,Trail Mix,Quick Commerce B,496,0
+2025-11-01,Trail Mix,Quick Commerce B,315,11
+2025-01-01,Protein Bar,Marketplace A,1962,0
+2025-02-01,Protein Bar,Marketplace A,1730,0
+2025-03-01,Protein Bar,Marketplace A,1722,0
+2025-04-01,Protein Bar,Marketplace A,819,14
+2025-05-01,Protein Bar,Marketplace A,1471,0
+2025-06-01,Protein Bar,Marketplace A,1206,8
+2025-07-01,Protein Bar,Marketplace A,1597,0
+2025-08-01,Protein Bar,Marketplace A,1666,0
+2025-09-01,Protein Bar,Marketplace A,1927,0
+2025-10-01,Protein Bar,Marketplace A,1767,0
+2025-11-01,Protein Bar,Marketplace A,1960,0
+2025-01-01,Protein Bar,Marketplace B,1022,0
+2025-02-01,Protein Bar,Marketplace B,996,0
+2025-03-01,Protein Bar,Marketplace B,927,0
+2025-04-01,Protein Bar,Marketplace B,821,0
+2025-05-01,Protein Bar,Marketplace B,964,0
+2025-06-01,Protein Bar,Marketplace B,779,0
+2025-07-01,Protein Bar,Marketplace B,1042,0
+2025-08-01,Protein Bar,Marketplace B,1115,0
+2025-09-01,Protein Bar,Marketplace B,897,0
+2025-10-01,Protein Bar,Marketplace B,999,0
+2025-11-01,Protein Bar,Marketplace B,921,0
+2025-01-01,Protein Bar,Quick Commerce A,1026,0
+2025-02-01,Protein Bar,Quick Commerce A,948,0
+2025-03-01,Protein Bar,Quick Commerce A,1272,0
+2025-04-01,Protein Bar,Quick Commerce A,928,0
+2025-05-01,Protein Bar,Quick Commerce A,1020,0
+2025-06-01,Protein Bar,Quick Commerce A,1351,0
+2025-07-01,Protein Bar,Quick Commerce A,947,0
+2025-08-01,Protein Bar,Quick Commerce A,1236,0
+2025-09-01,Protein Bar,Quick Commerce A,1262,0
+2025-10-01,Protein Bar,Quick Commerce A,844,6
+2025-11-01,Protein Bar,Quick Commerce A,1109,0
+2025-01-01,Protein Bar,Quick Commerce B,729,0
+2025-02-01,Protein Bar,Quick Commerce B,678,0
+2025-03-01,Protein Bar,Quick Commerce B,709,0
+2025-04-01,Protein Bar,Quick Commerce B,692,0
+2025-05-01,Protein Bar,Quick Commerce B,667,0
+2025-06-01,Protein Bar,Quick Commerce B,705,0
+2025-07-01,Protein Bar,Quick Commerce B,734,0
+2025-08-01,Protein Bar,Quick Commerce B,626,0
+2025-09-01,Protein Bar,Quick Commerce B,723,0
+2025-10-01,Protein Bar,Quick Commerce B,563,0
+2025-11-01,Protein Bar,Quick Commerce B,287,18
+2025-01-01,Sesame Oil,Marketplace A,1461,0
+2025-02-01,Sesame Oil,Marketplace A,1265,0
+2025-03-01,Sesame Oil,Marketplace A,1624,0
+2025-04-01,Sesame Oil,Marketplace A,1478,0
+2025-05-01,Sesame Oil,Marketplace A,1210,7
+2025-06-01,Sesame Oil,Marketplace A,1635,0
+2025-07-01,Sesame Oil,Marketplace A,1392,0
+2025-08-01,Sesame Oil,Marketplace A,1390,0
+2025-09-01,Sesame Oil,Marketplace A,1474,0
+2025-10-01,Sesame Oil,Marketplace A,1478,0
+2025-11-01,Sesame Oil,Marketplace A,986,12
+2025-01-01,Sesame Oil,Marketplace B,982,0
+2025-02-01,Sesame Oil,Marketplace B,809,0
+2025-03-01,Sesame Oil,Marketplace B,995,0
+2025-04-01,Sesame Oil,Marketplace B,941,0
+2025-05-01,Sesame Oil,Marketplace B,765,0
+2025-06-01,Sesame Oil,Marketplace B,869,0
+2025-07-01,Sesame Oil,Marketplace B,805,0
+2025-08-01,Sesame Oil,Marketplace B,496,14
+2025-09-01,Sesame Oil,Marketplace B,939,0
+2025-10-01,Sesame Oil,Marketplace B,662,7
+2025-11-01,Sesame Oil,Marketplace B,817,0
+2025-01-01,Sesame Oil,Quick Commerce A,1033,0
+2025-02-01,Sesame Oil,Quick Commerce A,882,0
+2025-03-01,Sesame Oil,Quick Commerce A,1039,0
+2025-04-01,Sesame Oil,Quick Commerce A,1003,0
+2025-05-01,Sesame Oil,Quick Commerce A,1047,0
+2025-06-01,Sesame Oil,Quick Commerce A,969,0
+2025-07-01,Sesame Oil,Quick Commerce A,1090,0
+2025-08-01,Sesame Oil,Quick Commerce A,514,18
+2025-09-01,Sesame Oil,Quick Commerce A,1134,0
+2025-10-01,Sesame Oil,Quick Commerce A,1014,0
+2025-11-01,Sesame Oil,Quick Commerce A,847,0
+2025-01-01,Sesame Oil,Quick Commerce B,688,0
+2025-02-01,Sesame Oil,Quick Commerce B,573,0
+2025-03-01,Sesame Oil,Quick Commerce B,314,14
+2025-04-01,Sesame Oil,Quick Commerce B,549,0
+2025-05-01,Sesame Oil,Quick Commerce B,321,15
+2025-06-01,Sesame Oil,Quick Commerce B,604,0
+2025-07-01,Sesame Oil,Quick Commerce B,565,0
+2025-08-01,Sesame Oil,Quick Commerce B,595,0
+2025-09-01,Sesame Oil,Quick Commerce B,639,0
+2025-10-01,Sesame Oil,Quick Commerce B,530,0
+2025-11-01,Sesame Oil,Quick Commerce B,577,0
+2025-01-01,Tomato Paste,Marketplace A,1745,0
+2025-02-01,Tomato Paste,Marketplace A,1729,0
+2025-03-01,Tomato Paste,Marketplace A,2026,0
+2025-04-01,Tomato Paste,Marketplace A,1997,0
+2025-05-01,Tomato Paste,Marketplace A,2292,0
+2025-06-01,Tomato Paste,Marketplace A,2157,0
+2025-07-01,Tomato Paste,Marketplace A,2700,0
+2025-08-01,Tomato Paste,Marketplace A,2461,0
+2025-09-01,Tomato Paste,Marketplace A,1098,16
+2025-10-01,Tomato Paste,Marketplace A,2749,0
+2025-11-01,Tomato Paste,Marketplace A,2509,0
+2025-01-01,Tomato Paste,Marketplace B,1061,0
+2025-02-01,Tomato Paste,Marketplace B,1060,0
+2025-03-01,Tomato Paste,Marketplace B,1151,0
+2025-04-01,Tomato Paste,Marketplace B,1172,0
+2025-05-01,Tomato Paste,Marketplace B,1527,0
+2025-06-01,Tomato Paste,Marketplace B,968,9
+2025-07-01,Tomato Paste,Marketplace B,1313,0
+2025-08-01,Tomato Paste,Marketplace B,795,14
+2025-09-01,Tomato Paste,Marketplace B,717,15
+2025-10-01,Tomato Paste,Marketplace B,1570,0
+2025-11-01,Tomato Paste,Marketplace B,1585,0
+2025-01-01,Tomato Paste,Quick Commerce A,1357,0
+2025-02-01,Tomato Paste,Quick Commerce A,1279,0
+2025-03-01,Tomato Paste,Quick Commerce A,1391,0
+2025-04-01,Tomato Paste,Quick Commerce A,1479,0
+2025-05-01,Tomato Paste,Quick Commerce A,1452,0
+2025-06-01,Tomato Paste,Quick Commerce A,1639,0
+2025-07-01,Tomato Paste,Quick Commerce A,1579,0
+2025-08-01,Tomato Paste,Quick Commerce A,1976,0
+2025-09-01,Tomato Paste,Quick Commerce A,1899,0
+2025-10-01,Tomato Paste,Quick Commerce A,1779,0
+2025-11-01,Tomato Paste,Quick Commerce A,2070,0
+2025-01-01,Tomato Paste,Quick Commerce B,665,0
+2025-02-01,Tomato Paste,Quick Commerce B,290,16
+2025-03-01,Tomato Paste,Quick Commerce B,541,7
+2025-04-01,Tomato Paste,Quick Commerce B,816,0
+2025-05-01,Tomato Paste,Quick Commerce B,970,0
+2025-06-01,Tomato Paste,Quick Commerce B,419,17
+2025-07-01,Tomato Paste,Quick Commerce B,753,0
+2025-08-01,Tomato Paste,Quick Commerce B,539,13
+2025-09-01,Tomato Paste,Quick Commerce B,932,0
+2025-10-01,Tomato Paste,Quick Commerce B,977,0
+2025-11-01,Tomato Paste,Quick Commerce B,1084,0
+2025-01-01,Pasta,Marketplace A,1424,0
+2025-02-01,Pasta,Marketplace A,1857,0
+2025-03-01,Pasta,Marketplace A,1521,0
+2025-04-01,Pasta,Marketplace A,1874,0
+2025-05-01,Pasta,Marketplace A,1581,0
+2025-06-01,Pasta,Marketplace A,1647,0
+2025-07-01,Pasta,Marketplace A,2115,0
+2025-08-01,Pasta,Marketplace A,1931,0
+2025-09-01,Pasta,Marketplace A,1179,15
+2025-10-01,Pasta,Marketplace A,2370,0
+2025-11-01,Pasta,Marketplace A,2187,0
+2025-01-01,Pasta,Marketplace B,924,0
+2025-02-01,Pasta,Marketplace B,1088,0
+2025-03-01,Pasta,Marketplace B,1035,0
+2025-04-01,Pasta,Marketplace B,1091,0
+2025-05-01,Pasta,Marketplace B,1188,0
+2025-06-01,Pasta,Marketplace B,1215,0
+2025-07-01,Pasta,Marketplace B,1136,0
+2025-08-01,Pasta,Marketplace B,1353,0
+2025-09-01,Pasta,Marketplace B,1243,0
+2025-10-01,Pasta,Marketplace B,1138,0
+2025-11-01,Pasta,Marketplace B,1298,0
+2025-01-01,Pasta,Quick Commerce A,993,0
+2025-02-01,Pasta,Quick Commerce A,1262,0
+2025-03-01,Pasta,Quick Commerce A,554,17
+2025-04-01,Pasta,Quick Commerce A,1104,0
+2025-05-01,Pasta,Quick Commerce A,1147,0
+2025-06-01,Pasta,Quick Commerce A,1358,0
+2025-07-01,Pasta,Quick Commerce A,1501,0
+2025-08-01,Pasta,Quick Commerce A,748,13
+2025-09-01,Pasta,Quick Commerce A,1534,0
+2025-10-01,Pasta,Quick Commerce A,1604,0
+2025-11-01,Pasta,Quick Commerce A,1475,0
+2025-01-01,Pasta,Quick Commerce B,469,7
+2025-02-01,Pasta,Quick Commerce B,623,0
+2025-03-01,Pasta,Quick Commerce B,820,0
+2025-04-01,Pasta,Quick Commerce B,616,0
+2025-05-01,Pasta,Quick Commerce B,675,0
+2025-06-01,Pasta,Quick Commerce B,894,0
+2025-07-01,Pasta,Quick Commerce B,803,0
+2025-08-01,Pasta,Quick Commerce B,817,0
+2025-09-01,Pasta,Quick Commerce B,462,13
+2025-10-01,Pasta,Quick Commerce B,982,0
+2025-11-01,Pasta,Quick Commerce B,932,0
+2025-01-01,Red Lentils,Marketplace A,1192,10
+2025-02-01,Red Lentils,Marketplace A,1532,0
+2025-03-01,Red Lentils,Marketplace A,1569,0
+2025-04-01,Red Lentils,Marketplace A,910,12
+2025-05-01,Red Lentils,Marketplace A,1550,0
+2025-06-01,Red Lentils,Marketplace A,1584,0
+2025-07-01,Red Lentils,Marketplace A,1702,0
+2025-08-01,Red Lentils,Marketplace A,1677,0
+2025-09-01,Red Lentils,Marketplace A,1712,0
+2025-10-01,Red Lentils,Marketplace A,1574,0
+2025-11-01,Red Lentils,Marketplace A,1623,0
+2025-01-01,Red Lentils,Marketplace B,932,0
+2025-02-01,Red Lentils,Marketplace B,791,0
+2025-03-01,Red Lentils,Marketplace B,902,0
+2025-04-01,Red Lentils,Marketplace B,965,0
+2025-05-01,Red Lentils,Marketplace B,988,0
+2025-06-01,Red Lentils,Marketplace B,960,0
+2025-07-01,Red Lentils,Marketplace B,980,0
+2025-08-01,Red Lentils,Marketplace B,951,0
+2025-09-01,Red Lentils,Marketplace B,868,0
+2025-10-01,Red Lentils,Marketplace B,916,0
+2025-11-01,Red Lentils,Marketplace B,952,0
+2025-01-01,Red Lentils,Quick Commerce A,947,0
+2025-02-01,Red Lentils,Quick Commerce A,1119,0
+2025-03-01,Red Lentils,Quick Commerce A,1040,0
+2025-04-01,Red Lentils,Quick Commerce A,1205,0
+2025-05-01,Red Lentils,Quick Commerce A,1111,0
+2025-06-01,Red Lentils,Quick Commerce A,615,14
+2025-07-01,Red Lentils,Quick Commerce A,997,0
+2025-08-01,Red Lentils,Quick Commerce A,972,0
+2025-09-01,Red Lentils,Quick Commerce A,968,0
+2025-10-01,Red Lentils,Quick Commerce A,1246,0
+2025-11-01,Red Lentils,Quick Commerce A,1246,0
+2025-01-01,Red Lentils,Quick Commerce B,370,12
+2025-02-01,Red Lentils,Quick Commerce B,627,0
+2025-03-01,Red Lentils,Quick Commerce B,601,0
+2025-04-01,Red Lentils,Quick Commerce B,630,0
+2025-05-01,Red Lentils,Quick Commerce B,287,15
+2025-06-01,Red Lentils,Quick Commerce B,663,0
+2025-07-01,Red Lentils,Quick Commerce B,396,11
+2025-08-01,Red Lentils,Quick Commerce B,708,0
+2025-09-01,Red Lentils,Quick Commerce B,651,0
+2025-10-01,Red Lentils,Quick Commerce B,657,0
+2025-11-01,Red Lentils,Quick Commerce B,580,0
+2025-01-01,Rock Salt,Marketplace A,1455,0
+2025-02-01,Rock Salt,Marketplace A,1766,0
+2025-03-01,Rock Salt,Marketplace A,1780,0
+2025-04-01,Rock Salt,Marketplace A,1728,0
+2025-05-01,Rock Salt,Marketplace A,1717,0
+2025-06-01,Rock Salt,Marketplace A,1681,0
+2025-07-01,Rock Salt,Marketplace A,2040,0
+2025-08-01,Rock Salt,Marketplace A,2065,0
+2025-09-01,Rock Salt,Marketplace A,2228,0
+2025-10-01,Rock Salt,Marketplace A,2036,0
+2025-11-01,Rock Salt,Marketplace A,2336,0
+2025-01-01,Rock Salt,Marketplace B,985,0
+2025-02-01,Rock Salt,Marketplace B,883,0
+2025-03-01,Rock Salt,Marketplace B,899,0
+2025-04-01,Rock Salt,Marketplace B,541,16
+2025-05-01,Rock Salt,Marketplace B,1045,0
+2025-06-01,Rock Salt,Marketplace B,1016,0
+2025-07-01,Rock Salt,Marketplace B,1134,0
+2025-08-01,Rock Salt,Marketplace B,1155,0
+2025-09-01,Rock Salt,Marketplace B,1345,0
+2025-10-01,Rock Salt,Marketplace B,1187,0
+2025-11-01,Rock Salt,Marketplace B,1237,0
+2025-01-01,Rock Salt,Quick Commerce A,521,17
+2025-02-01,Rock Salt,Quick Commerce A,1059,0
+2025-03-01,Rock Salt,Quick Commerce A,1111,0
+2025-04-01,Rock Salt,Quick Commerce A,1222,0
+2025-05-01,Rock Salt,Quick Commerce A,507,16
+2025-06-01,Rock Salt,Quick Commerce A,1161,0
+2025-07-01,Rock Salt,Quick Commerce A,1302,0
+2025-08-01,Rock Salt,Quick Commerce A,1296,0
+2025-09-01,Rock Salt,Quick Commerce A,1263,0
+2025-10-01,Rock Salt,Quick Commerce A,1534,0
+2025-11-01,Rock Salt,Quick Commerce A,1739,0
+2025-01-01,Rock Salt,Quick Commerce B,617,0
+2025-02-01,Rock Salt,Quick Commerce B,609,0
+2025-03-01,Rock Salt,Quick Commerce B,709,0
+2025-04-01,Rock Salt,Quick Commerce B,278,16
+2025-05-01,Rock Salt,Quick Commerce B,651,0
+2025-06-01,Rock Salt,Quick Commerce B,738,0
+2025-07-01,Rock Salt,Quick Commerce B,807,0
+2025-08-01,Rock Salt,Quick Commerce B,657,0
+2025-09-01,Rock Salt,Quick Commerce B,787,0
+2025-10-01,Rock Salt,Quick Commerce B,985,0
+2025-11-01,Rock Salt,Quick Commerce B,667,7
+2025-01-01,Corn Flakes,Marketplace A,351,0
+2025-02-01,Corn Flakes,Marketplace A,355,0
+2025-03-01,Corn Flakes,Marketplace A,398,0
+2025-04-01,Corn Flakes,Marketplace A,387,0
+2025-05-01,Corn Flakes,Marketplace A,375,0
+2025-06-01,Corn Flakes,Marketplace A,374,0
+2025-07-01,Corn Flakes,Marketplace A,303,0
+2025-08-01,Corn Flakes,Marketplace A,180,16
+2025-09-01,Corn Flakes,Marketplace A,153,17
+2025-10-01,Corn Flakes,Marketplace A,316,0
+2025-11-01,Corn Flakes,Marketplace A,443,0
+2025-01-01,Corn Flakes,Marketplace B,211,0
+2025-02-01,Corn Flakes,Marketplace B,209,0
+2025-03-01,Corn Flakes,Marketplace B,239,0
+2025-04-01,Corn Flakes,Marketplace B,238,0
+2025-05-01,Corn Flakes,Marketplace B,230,0
+2025-06-01,Corn Flakes,Marketplace B,211,0
+2025-07-01,Corn Flakes,Marketplace B,213,0
+2025-08-01,Corn Flakes,Marketplace B,203,0
+2025-09-01,Corn Flakes,Marketplace B,231,0
+2025-10-01,Corn Flakes,Marketplace B,193,0
+2025-11-01,Corn Flakes,Marketplace B,174,0
+2025-01-01,Corn Flakes,Quick Commerce A,267,0
+2025-02-01,Corn Flakes,Quick Commerce A,278,0
+2025-03-01,Corn Flakes,Quick Commerce A,287,0
+2025-04-01,Corn Flakes,Quick Commerce A,243,0
+2025-05-01,Corn Flakes,Quick Commerce A,241,0
+2025-06-01,Corn Flakes,Quick Commerce A,229,0
+2025-07-01,Corn Flakes,Quick Commerce A,291,0
+2025-08-01,Corn Flakes,Quick Commerce A,280,0
+2025-09-01,Corn Flakes,Quick Commerce A,238,0
+2025-10-01,Corn Flakes,Quick Commerce A,278,0
+2025-11-01,Corn Flakes,Quick Commerce A,167,12
+2025-01-01,Corn Flakes,Quick Commerce B,134,0
+2025-02-01,Corn Flakes,Quick Commerce B,74,14
+2025-03-01,Corn Flakes,Quick Commerce B,148,0
+2025-04-01,Corn Flakes,Quick Commerce B,153,0
+2025-05-01,Corn Flakes,Quick Commerce B,119,0
+2025-06-01,Corn Flakes,Quick Commerce B,140,0
+2025-07-01,Corn Flakes,Quick Commerce B,146,0
+2025-08-01,Corn Flakes,Quick Commerce B,155,0
+2025-09-01,Corn Flakes,Quick Commerce B,143,0
+2025-10-01,Corn Flakes,Quick Commerce B,136,0
+2025-11-01,Corn Flakes,Quick Commerce B,143,0
+2025-01-01,Rice Crackers,Marketplace A,788,0
+2025-02-01,Rice Crackers,Marketplace A,291,17
+2025-03-01,Rice Crackers,Marketplace A,754,0
+2025-04-01,Rice Crackers,Marketplace A,753,0
+2025-05-01,Rice Crackers,Marketplace A,921,0
+2025-06-01,Rice Crackers,Marketplace A,907,0
+2025-07-01,Rice Crackers,Marketplace A,767,0
+2025-08-01,Rice Crackers,Marketplace A,816,0
+2025-09-01,Rice Crackers,Marketplace A,957,0
+2025-10-01,Rice Crackers,Marketplace A,854,0
+2025-11-01,Rice Crackers,Marketplace A,1061,0
+2025-01-01,Rice Crackers,Marketplace B,388,0
+2025-02-01,Rice Crackers,Marketplace B,400,0
+2025-03-01,Rice Crackers,Marketplace B,480,0
+2025-04-01,Rice Crackers,Marketplace B,505,0
+2025-05-01,Rice Crackers,Marketplace B,484,0
+2025-06-01,Rice Crackers,Marketplace B,524,0
+2025-07-01,Rice Crackers,Marketplace B,476,0
+2025-08-01,Rice Crackers,Marketplace B,504,0
+2025-09-01,Rice Crackers,Marketplace B,489,0
+2025-10-01,Rice Crackers,Marketplace B,512,0
+2025-11-01,Rice Crackers,Marketplace B,686,0
+2025-01-01,Rice Crackers,Quick Commerce A,543,0
+2025-02-01,Rice Crackers,Quick Commerce A,509,0
+2025-03-01,Rice Crackers,Quick Commerce A,482,0
+2025-04-01,Rice Crackers,Quick Commerce A,565,0
+2025-05-01,Rice Crackers,Quick Commerce A,214,17
+2025-06-01,Rice Crackers,Quick Commerce A,267,15
+2025-07-01,Rice Crackers,Quick Commerce A,530,0
+2025-08-01,Rice Crackers,Quick Commerce A,569,0
+2025-09-01,Rice Crackers,Quick Commerce A,602,0
+2025-10-01,Rice Crackers,Quick Commerce A,607,0
+2025-11-01,Rice Crackers,Quick Commerce A,667,0
+2025-01-01,Rice Crackers,Quick Commerce B,294,0
+2025-02-01,Rice Crackers,Quick Commerce B,302,0
+2025-03-01,Rice Crackers,Quick Commerce B,302,0
+2025-04-01,Rice Crackers,Quick Commerce B,356,0
+2025-05-01,Rice Crackers,Quick Commerce B,312,0
+2025-06-01,Rice Crackers,Quick Commerce B,162,13
+2025-07-01,Rice Crackers,Quick Commerce B,285,0
+2025-08-01,Rice Crackers,Quick Commerce B,350,0
+2025-09-01,Rice Crackers,Quick Commerce B,350,0
+2025-10-01,Rice Crackers,Quick Commerce B,347,0
+2025-11-01,Rice Crackers,Quick Commerce B,337,0
