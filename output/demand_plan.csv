@@ -1,0 +1,61 @@
+product,channel,forecast,safety_stock,stock_in_hand,open_orders,order_qty,days_of_stock,note
+Sesame Oil,Marketplace A,1597.0,773.0,320,280,1770.0,6.2,"Urgent, under 10 days of stock"
+Tomato Paste,Marketplace A,2607.0,1262.0,800,650,2420.0,9.5,"Urgent, under 10 days of stock"
+Pasta,Marketplace A,2328.0,1127.0,832,1160,1460.0,11.1,
+Trail Mix,Marketplace A,1174.0,568.0,627,90,1020.0,16.6,
+Rock Salt,Marketplace A,2278.0,1102.0,1242,1110,1030.0,16.9,
+Filter Coffee,Marketplace A,570.0,276.0,330,20,500.0,17.9,
+Fruit Muesli,Marketplace A,897.0,434.0,554,350,430.0,19.2,
+Rice Crackers,Marketplace A,1002.0,485.0,800,480,210.0,24.7,
+Green Tea,Marketplace A,1236.0,598.0,1147,0,690.0,28.8,
+Herbal Tea,Marketplace A,782.0,378.0,767,430,0.0,30.4,Enough stock
+Protein Bar,Marketplace A,1941.0,939.0,1917,970,0.0,30.6,Enough stock
+Peanut Butter,Marketplace A,2397.0,1160.0,2717,540,300.0,35.1,
+Rolled Oats,Marketplace A,1364.0,660.0,1606,430,0.0,36.5,Enough stock
+Red Lentils,Marketplace A,1665.0,805.0,2084,780,0.0,38.8,Enough stock
+Corn Flakes,Marketplace A,397.0,192.0,505,80,0.0,39.5,Enough stock
+Rock Salt,Marketplace B,1273.0,616.0,200,220,1470.0,4.9,"Urgent, under 10 days of stock"
+Protein Bar,Marketplace B,961.0,465.0,269,490,670.0,8.7,"Urgent, under 10 days of stock"
+Peanut Butter,Marketplace B,1401.0,678.0,478,550,1050.0,10.6,
+Filter Coffee,Marketplace B,359.0,174.0,126,170,240.0,10.9,
+Trail Mix,Marketplace B,740.0,358.0,290,330,480.0,12.1,
+Pasta,Marketplace B,1269.0,614.0,501,540,840.0,12.2,
+Corn Flakes,Marketplace B,196.0,95.0,98,50,140.0,15.5,
+Rolled Oats,Marketplace B,825.0,399.0,429,110,680.0,16.1,
+Red Lentils,Marketplace B,946.0,458.0,530,180,690.0,17.4,
+Fruit Muesli,Marketplace B,515.0,249.0,314,100,350.0,18.9,
+Green Tea,Marketplace B,693.0,335.0,558,360,110.0,25.0,
+Herbal Tea,Marketplace B,410.0,199.0,348,230,30.0,26.3,
+Tomato Paste,Marketplace B,1586.0,768.0,1365,250,740.0,26.7,
+Sesame Oil,Marketplace B,873.0,422.0,871,110,310.0,30.9,
+Rice Crackers,Marketplace B,609.0,295.0,887,250,0.0,45.1,Enough stock
+Rock Salt,Quick Commerce A,1620.0,366.0,217,700,1070.0,4.2,"Urgent, under 10 days of stock"
+Herbal Tea,Quick Commerce A,516.0,116.0,77,230,320.0,4.6,"Urgent, under 10 days of stock"
+Green Tea,Quick Commerce A,837.0,189.0,158,140,730.0,5.8,"Urgent, under 10 days of stock"
+Fruit Muesli,Quick Commerce A,634.0,143.0,140,120,520.0,6.8,"Urgent, under 10 days of stock"
+Protein Bar,Quick Commerce A,1148.0,259.0,250,40,1120.0,6.8,"Urgent, under 10 days of stock"
+Corn Flakes,Quick Commerce A,276.0,62.0,62,30,250.0,7.0,"Urgent, under 10 days of stock"
+Red Lentils,Quick Commerce A,1218.0,275.0,373,650,470.0,9.5,"Urgent, under 10 days of stock"
+Rice Crackers,Quick Commerce A,651.0,147.0,248,220,330.0,11.8,
+Pasta,Quick Commerce A,1560.0,352.0,721,130,1060.0,14.3,
+Sesame Oil,Quick Commerce A,976.0,220.0,561,410,220.0,17.8,
+Rolled Oats,Quick Commerce A,1110.0,251.0,687,160,510.0,19.2,
+Peanut Butter,Quick Commerce A,1744.0,394.0,1119,640,380.0,19.9,
+Tomato Paste,Quick Commerce A,1996.0,451.0,1885,820,0.0,29.3,Enough stock
+Filter Coffee,Quick Commerce A,465.0,105.0,570,210,0.0,38.0,Enough stock
+Trail Mix,Quick Commerce A,925.0,209.0,1142,450,0.0,38.3,Enough stock
+Corn Flakes,Quick Commerce B,144.0,33.0,20,60,100.0,4.3,"Urgent, under 10 days of stock"
+Rolled Oats,Quick Commerce B,588.0,133.0,105,310,310.0,5.5,"Urgent, under 10 days of stock"
+Filter Coffee,Quick Commerce B,260.0,59.0,52,120,150.0,6.2,"Urgent, under 10 days of stock"
+Rice Crackers,Quick Commerce B,351.0,79.0,98,140,190.0,8.7,"Urgent, under 10 days of stock"
+Protein Bar,Quick Commerce B,689.0,156.0,202,90,550.0,9.1,"Urgent, under 10 days of stock"
+Tomato Paste,Quick Commerce B,1046.0,236.0,441,290,550.0,13.1,
+Fruit Muesli,Quick Commerce B,387.0,87.0,170,120,180.0,13.6,
+Pasta,Quick Commerce B,945.0,213.0,527,20,610.0,17.3,
+Red Lentils,Quick Commerce B,631.0,143.0,367,90,320.0,18.0,
+Trail Mix,Quick Commerce B,499.0,113.0,351,250,10.0,21.8,
+Peanut Butter,Quick Commerce B,882.0,199.0,705,200,180.0,24.8,
+Green Tea,Quick Commerce B,486.0,110.0,412,200,0.0,26.3,Enough stock
+Rock Salt,Quick Commerce B,908.0,205.0,888,430,0.0,30.3,Enough stock
+Sesame Oil,Quick Commerce B,589.0,133.0,627,120,0.0,33.0,Enough stock
+Herbal Tea,Quick Commerce B,295.0,67.0,354,80,0.0,37.3,Enough stock
